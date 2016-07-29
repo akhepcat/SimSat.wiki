@@ -7,7 +7,7 @@ Um, no.  It's because qdisc doesn't like packets being dropped in the netem befo
 
 * Should I be concerned about the "RTNETLINK answers: Invalid argument" Error?
 
-It's mostly cosmetic for our use, but the error often occurs when the bridge port does not have a valid hardware address.
+It's mostly cosmetic for our use, but the error often occurs when the bridge port does not have a valid hardware address, such as during turn-up of the bridge.
 
 
 
