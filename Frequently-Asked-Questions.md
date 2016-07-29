@@ -9,11 +9,11 @@ Um, no.  It's because qdisc doesn't like packets being dropped in the netem befo
 
 There are a few different places where this error could show up, and depending on where, it could be mostly cosmetic:
 
-1 the error often occurs when the bridge port does not have a valid hardware address, such as during turn-up of the bridge.   
+1. The error often occurs when the bridge port does not have a valid hardware address, such as during turn-up of the bridge.   
 
-2 It can also be seen when there are differences in MTU size across physical interfaces, as by default it will use the smallest MTU size, and the error is generated when trying to adjust upward.  (We could work around the MTU issue by adding a 'dummy' interface with the MTU=9000 before adding physical interfaces... but we're lazy)
+2. It can also be seen when there are differences in MTU size across physical interfaces, as by default it will use the smallest MTU size, and the error is generated when trying to adjust upward.  (We could work around the MTU issue by adding a 'dummy' interface with the MTU=9000 before adding physical interfaces... but we're lazy)
 
-3 You may not have all the modules installed or available: you may need to install additional packages to support this.
+3. You may not have all the modules installed or available: you may need to install additional packages to support this.
 
 ### It's not working, and I can't see any eth* interfaces!
 
