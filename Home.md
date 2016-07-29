@@ -5,3 +5,7 @@ Welcome to the SimSat wiki!
 
 Um, no.  It's because qdisc doesn't like packets being dropped in the netem before the packet scheduler. it's a silly error, and means nothing to us in this use case.
 
+
+* Is there a better write-up than the horrible README.md ?
+
+Yes, actually, there is.  You can [read it here](http://projects.jason-rush.com/turn-an-old-pc-into-a-network-bandwidth-and-latency-simulator/).
